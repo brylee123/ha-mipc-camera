@@ -14,8 +14,7 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/brylee123/ha-mipc-camera/issues",
   "requirements": [
-    "json5==0.9.28",
-    "pycryptodome==3.24.1"
+    "mipc-camera-client-local==0.2.0"
   ],
-  "version": "0.2.0b9"
+  "version": "0.2.0b10"
 }

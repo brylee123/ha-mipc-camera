@@ -11,8 +11,8 @@ from homeassistant.exceptions import (
     ServiceValidationError,
 )
 from homeassistant.helpers import config_validation as cv
+from mipc_camera_client_local.profiles import stream_profiles
 
-from ._vendor.mipc_camera_client.profiles import stream_profiles
 from .api import MipcAuthenticationError, MipcError, MipcHub
 from .const import (
     CONF_ENABLE_PTZ,

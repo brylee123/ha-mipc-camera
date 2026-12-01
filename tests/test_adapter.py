@@ -292,7 +292,7 @@ def test_event_session_failure_closes_without_affecting_controls(failure):
 
 
 def test_profile_discovery_uses_bounded_decoder_and_returns_measured_metadata():
-    from custom_components.mipc_camera._vendor.mipc_camera_client.profiles import (
+    from mipc_camera_client_local.profiles import (
         StreamProfile,
     )
 

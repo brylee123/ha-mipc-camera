@@ -8,8 +8,8 @@ from unittest.mock import MagicMock, create_autospec, patch
 import pytest
 from homeassistant.const import STATE_UNAVAILABLE, STATE_UNKNOWN
 from homeassistant.helpers import entity_registry as er
+from mipc_camera_client_local import MipcCameraClient
 
-from custom_components.mipc_camera._vendor.mipc_camera_client import MipcCameraClient
 from custom_components.mipc_camera.api import MipcTransportError, MipcUnsupportedError
 from custom_components.mipc_camera.motion import (
     MipcMotionCoordinator,

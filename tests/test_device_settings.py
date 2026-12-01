@@ -143,7 +143,7 @@ def test_adapter_routes_new_controls_without_touching_other_settings(
 
 
 def test_adapter_derives_labels_from_verified_flags_and_sanitizes_network():
-    from custom_components.mipc_camera._vendor.mipc_camera_client.device_settings import (
+    from mipc_camera_client_local.device_settings import (
         NetworkInterface,
     )
 

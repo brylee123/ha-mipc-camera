@@ -203,11 +203,13 @@ The camera uses legacy LAN authentication. Limit access to trusted devices, idea
 
 ## Known limitations
 
+- **Live video compatibility:** [issue #11](https://github.com/brylee123/ha-mipc-camera/issues/11) tracks RTMP playback failures and go2rtc crashes reported on f300/f004 firmware. Packaging changes do not resolve that issue.
+
 - **Firmware support varies.** Missing or unsupported settings are omitted. Reload to discover capability changes; unreadable settings become unavailable.
 - **Timezone is read-only.** Tested firmware can acknowledge a change while shifting its clock incorrectly.
 - **Recording modes control camera SD storage.** External MIPC recording boxes are not configured here. Storage usage is a ratio; unverified raw units are not presented as bytes.
 - **Speaker playback is not live two-way talk.** Browser microphone capture and full two-way WebRTC talk are not implemented.
-- **This beta bundles the updated Python library.** It does not use the older PyPI release. See [dependency details](docs/DEVELOPMENT.md#temporary-library-bundle).
+- **Python dependency:** Home Assistant installs `mipc-camera-client-local==0.2.0` from PyPI. No library code is bundled. See [dependency details](docs/DEVELOPMENT.md#published-library-dependency).
 
 ## Troubleshooting
 

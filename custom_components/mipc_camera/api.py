@@ -1,4 +1,4 @@
-"""Synchronous, serialized adapter for the temporarily bundled local client."""
+"""Synchronous, serialized adapter for the independently published local client."""
 
 import threading
 from collections.abc import Callable
@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 from typing import Any
 from urllib.parse import urlsplit
 
-from ._vendor.mipc_camera_client import (
+from mipc_camera_client_local import (
     MipcAuthenticationError,
     MipcCameraClient,
     MipcError,
@@ -15,7 +15,8 @@ from ._vendor.mipc_camera_client import (
     MipcTransportError,
     MipcUnsupportedError,
 )
-from ._vendor.mipc_camera_client.device_settings import recording_mode
+from mipc_camera_client_local.device_settings import recording_mode
+
 from .capabilities import Setting, value_at
 
 
