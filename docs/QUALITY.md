@@ -20,7 +20,12 @@ Reviewed against the [integration concepts](https://contributors.home-assistant.
 
 ## Deliberate limits and remaining release work
 
-The user requested a temporary SDK bundle for live testing. Core integrations normally use a separately published PyPI dependency; this beta vendors the exact reviewed library source, retains its BSD license and records its commit. The resource lookup is the only namespace adaptation. Before a normal dependency-based release, publish the updated SDK, replace the vendor adapter import with that pinned dependency, remove `_vendor`, and rerun offline and hardware tests. Do not silently fall back to the older PyPI release.
+The temporary SDK bundle has been removed. Runtime protocol code is provided by
+`mipc-camera-client-local==0.2.0`, a separately maintained PyPI distribution
+imported as `mipc_camera_client_local`. The original BSD license and Pan Maruda's
+attribution remain in that package. Diagnostics report the installed distribution
+version. Publishing the exact dependency and passing clean-install CI are release
+prerequisites; local wheel testing alone does not establish PyPI availability.
 
 The SDK is synchronous and owns its serialized, bounded HTTP session. It runs in the executor rather than blocking the event loop. A native async SDK and injected web session would be a separate library change; no Platinum claim is made. Typed Home Assistant entry points do not imply that all dynamic camera response documents have a strict schema.
 

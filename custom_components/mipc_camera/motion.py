@@ -10,8 +10,8 @@ from typing import TYPE_CHECKING
 
 from homeassistant.core import callback
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
+from mipc_camera_client_local.events import MotionEvent
 
-from ._vendor.mipc_camera_client.events import MotionEvent
 from .api import MipcError, MipcUnsupportedError
 
 if TYPE_CHECKING:

@@ -1,6 +1,7 @@
 """Explicit whitelist: no raw device documents, credentials, IDs or media URLs."""
 
-from ._vendor import LIBRARY_COMMIT, LIBRARY_VERSION
+from importlib.metadata import version
+
 from .const import DEFAULT_OPTIONS
 from .motion import motion_armed
 
@@ -8,8 +9,7 @@ from .motion import motion_armed
 async def async_get_config_entry_diagnostics(hass, entry):
     coordinator = entry.runtime_data
     return {
-        "library_version": LIBRARY_VERSION,
-        "library_commit": LIBRARY_COMMIT,
+        "library_version": version("mipc-camera-client-local"),
         "connected": coordinator.last_update_success,
         "motion_listener_connected": bool(
             coordinator.motion and coordinator.motion.last_update_success

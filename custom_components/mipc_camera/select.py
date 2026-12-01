@@ -5,8 +5,8 @@ from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import HomeAssistantError, ServiceValidationError
 from homeassistant.helpers.entity import EntityCategory
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
+from mipc_camera_client_local.profiles import stream_profiles
 
-from ._vendor.mipc_camera_client.profiles import stream_profiles
 from .api import MipcError
 from .capabilities import Setting, settings_for
 from .const import CONF_ENABLE_STREAM, CONF_STREAM_TOKEN, DEFAULT_OPTIONS, DOMAIN
