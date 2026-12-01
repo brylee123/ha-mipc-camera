@@ -13,7 +13,7 @@ View compatible MIPC cameras, adjust settings, move their motors, receive motion
 
 **Beta · Local connection · UI setup · No MIPC cloud account required**
 
-An independent community integration for [MIPC](https://play.google.com/store/apps/details?id=com.mining.app.mipca), available as a **HACS custom repository**. Features depend on camera firmware. This is not an official Home Assistant integration.
+An independent community integration for [MIPC](https://play.google.com/store/apps/details?id=com.mining.app.mipca), available as a **Marketplace/HACS custom repository**. Features depend on camera firmware. This is not an official Home Assistant integration.
 
 [Install](#installation) · [Configure](#configuration) · [Features](#supported-features) · [Motion](#motion-and-alarms) · [Security](#privacy-and-network-security) · [Help](#troubleshooting)
 
@@ -33,7 +33,18 @@ SD recording settings were checked, but footage was not tested because no usable
 
 ## Installation
 
-### HACS (recommended)
+### Marketplace — Home Assistant 2026.11 and newer
+
+[![Open this repository in Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=brylee123&repository=ha-mipc-camera&category=integration)
+
+1. Open **Settings → Marketplace**, or use the button above.
+2. Add `https://github.com/brylee123/ha-mipc-camera` as a custom repository with type **Integration** when prompted.
+3. Open **MIPC Camera** and install it. Catalogue inclusion is pending, so add the custom repository if search does not find it.
+4. Follow any restart prompt, then continue with [Configuration](#configuration).
+
+Marketplace is built into Home Assistant 2026.11 and newer. It uses the same catalogue and `hacs.json` as HACS; no separate HACS installation is needed.
+
+### HACS — Home Assistant 2026.10
 
 [![Open this repository in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=brylee123&repository=ha-mipc-camera&category=integration)
 
@@ -43,7 +54,7 @@ SD recording settings were checked, but footage was not tested because no usable
 4. Find **MIPC Camera** in HACS and download it.
 5. Restart Home Assistant, then continue with [Configuration](#configuration).
 
-The button opens this repository in HACS. Use the steps above if the link does not work in your browser.
+The HACS button remains compatible with Marketplace. Use the steps above if the link does not work in your browser.
 
 ### Manual installation
 
@@ -230,9 +241,9 @@ For help, [open an issue](https://github.com/brylee123/ha-mipc-camera/issues/new
 
 ## Updating and removing
 
-**Update:** back up Home Assistant, download the update through HACS and restart. For manual installations, replace the integration folder and restart. Review release notes and migration notes first.
+**Update:** back up Home Assistant, download the update through Marketplace or HACS and follow its restart prompt. For manual installations, replace the integration folder and restart. Review release notes and migration notes first.
 
-**Remove:** delete each camera entry under **Settings → Devices & services**, then remove MIPC Camera through HACS and restart. For manual installations, remove only `custom_components/mipc_camera`. Removal does not reset the camera or erase its SD card.
+**Remove:** delete each camera entry under **Settings → Devices & services**, then remove MIPC Camera through Marketplace or HACS and restart. For manual installations, remove only `custom_components/mipc_camera`. Removal does not reset the camera or erase its SD card.
 
 ## Development and credits
 
