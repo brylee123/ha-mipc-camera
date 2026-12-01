@@ -251,4 +251,4 @@ For help, [open an issue](https://github.com/brylee123/ha-mipc-camera/issues/new
 
 Built on [Pan Maruda's original MIPC Python client](https://github.com/pan-maruda/mipc-camera-client-python). Thanks to **Pan Maruda** for the original client and protocol work.
 
-Maintained by **brylee123**, a programmer by trade, with AI assistance and review/testing against a real camera. Source code uses the [BSD 3-Clause license](LICENSE). MIPC names and artwork belong to their respective owners; see [logo provenance](custom_components/mipc_camera/brand/README.md). This project is not affiliated with or endorsed by MIPC or Home Assistant.
+Maintained by **brylee123**, a programmer by trade, with AI assistance and review/testing against a real camera. Source code uses the [BSD 3-Clause license](LICENSE). MIPC names and artwork belong to their respective owners; see [logo provenance](docs/BRANDING.md). This project is not affiliated with or endorsed by MIPC or Home Assistant.
